@@ -4,7 +4,7 @@
 
 	<groupId>adb812a6-130a-4abc-bd34-753e180d3b3f</groupId>
 	<artifactId>cicd-demo3</artifactId>
-	<version>1.0.0-SNAPSHOT</version>
+	<version>1.0.1-SNAPSHOT</version>
 	<packaging>mule-application</packaging>
 
 	<name>cicd-demo3</name>
